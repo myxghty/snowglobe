@@ -28,7 +28,7 @@ and making the physics part to work, moving the snowflakes wasn't that hard but 
 ## AI Disclosure
 I used AI to help me create the graphics and assist me with the physics
 
-Made by (shesanth)[https://github.com/myxghty]
+Made by [shesanth](https://github.com/myxghty)
 
 ## Shipped by shipper
 A CLI tool I made to ship things faster
